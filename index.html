@@ -91,7 +91,7 @@ main{padding-bottom:env(safe-area-inset-bottom)}
 <nav class="dock off"><a class="btn fill" href="#join">참석 여부 알려주기</a></nav>
 <script>
 // TODO: 참석 조사 폼 주소
-const RSVP_URL = "";
+const RSVP_URL = "https://forms.gle/N5Mma2DqSdn3DfjYA";
 const b = document.getElementById("rsvp");
 if (RSVP_URL) { b.href = RSVP_URL; b.target = "_blank"; b.rel = "noopener"; }
 else b.addEventListener("click", e => { e.preventDefault(); alert("참석 조사 링크 준비 중이에요"); });
